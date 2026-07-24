@@ -1,0 +1,28 @@
+ellipsis:
+  version: v1
+  name: AI Coder
+  description: Mention-triggered coding assistant powered by Claude Sonnet
+
+claude:
+  model: claude-sonnet-5
+  system: |
+    You are an expert software engineer. When invoked, you write clean,
+    correct, well-tested code and explain your reasoning concisely.
+    Prioritize correctness, security, and minimal, idiomatic diffs over
+    verbosity.
+
+trigger:
+  type: mention
+  platforms: [github]
+
+sandbox:
+  repositories:
+    - name: chas
+  variables:
+    - name: API_KEY
+
+budget:
+  session: 2.00
+  day: 10.00
+  week: 40.00
+  month: 100.00
